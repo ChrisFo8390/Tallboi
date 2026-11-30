@@ -75,6 +75,40 @@
         "timestamp": 1795801476,
         "total": 195,
         "window": 1
+      },
+      {
+        "heating": 30,
+        "phases": {
+          "QGL": 62
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795806832,
+        "total": 74,
+        "window": 1
+      },
+      {
+        "heating": 61,
+        "phases": {
+          "CLEANING": 43,
+          "QGL": 39
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1795811821,
+        "total": 175,
+        "window": 1
+      },
+      {
+        "heating": 34,
+        "phases": {
+          "CLEANING": 57,
+          "HOMING": 7,
+          "QGL": 38
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795887652,
+        "total": 127,
+        "window": 1
       }
     ]
   },
@@ -84,8 +118,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"PLA-Ute_Rentenkasse_lid_Wood-1_amp0p40-54.5248g-1h14m.gcode\",\"job_id\":\"000032\",\"object_height\":13.0,\"start_time\":1795801280.9796317}",
-        "outlines": "{\"filename\":\"PLA-Ute_Rentenkasse_lid_Wood-1_amp0p40-54.5248g-1h14m.gcode\",\"objects\":[[[72.6,97.6],[227.4,97.6],[227.4,202.4],[72.6,202.4]]]}"
+        "last_occupied": "{\"filename\":\"PLA-Ute_Rentenkasse_lid-20.8619g-31m.gcode\",\"job_id\":\"000034\",\"object_height\":2.0,\"start_time\":1795887524.9767878}",
+        "outlines": "{\"filename\":\"PLA-Ute_Rentenkasse_lid-20.8619g-31m.gcode\",\"objects\":[[[222.7,98.0],[223.3,98.2],[224.5,98.7],[225.5,99.5],[226.0,100.0],[226.6,101.1],[226.8,101.7],[227.0,103.0],[227.0,197.0],[226.8,198.3],[226.3,199.5],[225.5,200.5],[225.0,201.0],[224.5,201.3],[223.3,201.8],[222.0,202.0],[78.0,202.0],[76.7,201.8],[75.5,201.3],[74.5,200.5],[74.0,200.0],[73.4,198.9],[73.1,197.7],[73.0,197.0],[73.0,103.0],[73.2,101.8],[73.4,101.1],[74.0,100.0],[75.0,99.0],[75.5,98.7],[76.7,98.2],[78.0,98.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -223,7 +257,7 @@
             "tmc2240 stepper_z2",
             "tmc2240 stepper_z3"
           ],
-          "timestamp": "2026-11-27T18:25:01Z"
+          "timestamp": "2026-11-28T18:51:28Z"
         },
         "optional": [
           "neopixel Chamber",
@@ -289,20 +323,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.02333333333333329
+            "used_h": 6.621666666667608
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.02333333333333329
+            "used_h": 6.621666666667608
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.02333333333333329
+            "used_h": 6.621666666667608
           }
         },
-        "total_h": 0.02333333333333329
+        "total_h": 6.621666666667608
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -676,10 +710,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.15137574076652527
+        "heat_rate": 0.23770122230052948
       },
       "heater_bed": {
-        "heat_rate": 1.923790693283081
+        "heat_rate": 1.977417230606079
       }
     }
   },
