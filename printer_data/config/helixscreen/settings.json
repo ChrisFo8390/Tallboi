@@ -257,7 +257,7 @@
             "tmc2240 stepper_z2",
             "tmc2240 stepper_z3"
           ],
-          "timestamp": "2026-11-28T18:51:28Z"
+          "timestamp": "2026-11-30T18:34:37Z"
         },
         "optional": [
           "neopixel Chamber",
