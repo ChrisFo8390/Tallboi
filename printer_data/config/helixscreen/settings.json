@@ -109,6 +109,30 @@
         "timestamp": 1795887652,
         "total": 127,
         "window": 1
+      },
+      {
+        "heating": 46,
+        "phases": {
+          "CLEANING": 42,
+          "HOMING": 9,
+          "QGL": 39
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796065821,
+        "total": 117,
+        "window": 1
+      },
+      {
+        "heating": 115,
+        "phases": {
+          "CLEANING": 34,
+          "HOMING": 11,
+          "QGL": 40
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796069348,
+        "total": 182,
+        "window": 1
       }
     ]
   },
@@ -118,8 +142,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"PLA-Ute_Rentenkasse_lid-20.8619g-31m.gcode\",\"job_id\":\"000034\",\"object_height\":2.0,\"start_time\":1795887524.9767878}",
-        "outlines": "{\"filename\":\"PLA-Ute_Rentenkasse_lid-20.8619g-31m.gcode\",\"objects\":[[[222.7,98.0],[223.3,98.2],[224.5,98.7],[225.5,99.5],[226.0,100.0],[226.6,101.1],[226.8,101.7],[227.0,103.0],[227.0,197.0],[226.8,198.3],[226.3,199.5],[225.5,200.5],[225.0,201.0],[224.5,201.3],[223.3,201.8],[222.0,202.0],[78.0,202.0],[76.7,201.8],[75.5,201.3],[74.5,200.5],[74.0,200.0],[73.4,198.9],[73.1,197.7],[73.0,197.0],[73.0,103.0],[73.2,101.8],[73.4,101.1],[74.0,100.0],[75.0,99.0],[75.5,98.7],[76.7,98.2],[78.0,98.0]]]}"
+        "last_occupied": "{\"filename\":\"PLA-Zusammengefuhrt-30.5915g-52m.gcode\",\"job_id\":\"000036\",\"object_height\":2.0,\"start_time\":1796069165.5383778}",
+        "outlines": "{\"filename\":\"PLA-Zusammengefuhrt-30.5915g-52m.gcode\",\"objects\":[[[32.7,194.2],[248.2,194.2],[248.2,253.5],[32.7,253.5]],[[37.1,111.7],[252.7,111.7],[252.7,179.1],[37.1,179.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -257,7 +281,7 @@
             "tmc2240 stepper_z2",
             "tmc2240 stepper_z3"
           ],
-          "timestamp": "2026-11-30T18:34:37Z"
+          "timestamp": "2026-11-30T20:03:44Z"
         },
         "optional": [
           "neopixel Chamber",
@@ -323,24 +347,27 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 6.621666666667608
+            "used_h": 7.938888888890036
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 6.621666666667608
+            "used_h": 7.938888888890036
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 6.621666666667608
+            "used_h": 7.938888888890036
           }
         },
-        "total_h": 6.621666666667608
+        "total_h": 7.938888888890036
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
       "moonraker_port": 7125,
+      "motion": {
+        "jog_speed_z": 3600
+      },
       "panel_widgets": {
         "home": {
           "grid": "12x8",
@@ -710,10 +737,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.23770122230052948
+        "heat_rate": 0.279747873544693
       },
       "heater_bed": {
-        "heat_rate": 1.977417230606079
+        "heat_rate": 1.6942942142486572
       }
     }
   },
