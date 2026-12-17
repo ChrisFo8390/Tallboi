@@ -281,7 +281,7 @@
             "tmc2240 stepper_z2",
             "tmc2240 stepper_z3"
           ],
-          "timestamp": "2026-12-16T22:06:08Z"
+          "timestamp": "2026-12-16T22:10:23Z"
         },
         "optional": [
           "neopixel Chamber",
@@ -750,7 +750,7 @@
   },
   "ui": {},
   "update": {
-    "dismissed_version": "0.99.24"
+    "dismissed_version": "1.1.4"
   },
   "wifi_expected": true,
   "wizard_completed": true
