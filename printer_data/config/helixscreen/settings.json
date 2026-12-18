@@ -10,9 +10,9 @@
     "gcode_render_mode": 3,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.295253,
+      "frame_ms": 7.380415,
       "passed": false,
-      "version": "1.1.3 (51228a1)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -144,6 +144,18 @@
         "timestamp": 1797526013,
         "total": 125,
         "window": 1
+      },
+      {
+        "heating": 80,
+        "phases": {
+          "CLEANING": 22,
+          "QGL": 35
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1797627458,
+        "total": 124,
+        "window": 1
       }
     ]
   },
@@ -153,8 +165,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"PLA-Geschenk_box-228.878g-4h23m.gcode\",\"job_id\":\"000037\",\"object_height\":40.0,\"start_time\":1797525887.822997}",
-        "outlines": "{\"filename\":\"PLA-Geschenk_box-228.878g-4h23m.gcode\",\"objects\":[[[30.9,86.8],[270.9,86.8],[270.9,261.8],[30.9,261.8]]]}"
+        "last_occupied": "{\"filename\":\"PLA-Lidipt-79.1298g-1h32m.gcode\",\"job_id\":\"000039\",\"object_height\":21.2,\"start_time\":1797625969.4865196}",
+        "outlines": "{\"filename\":\"PLA-Lidipt-79.1298g-1h32m.gcode\",\"objects\":[[[27.0,77.6],[271.9,77.6],[271.9,256.7],[27.0,256.7]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -292,7 +304,7 @@
             "tmc2240 stepper_z2",
             "tmc2240 stepper_z3"
           ],
-          "timestamp": "2026-12-17T14:11:17Z"
+          "timestamp": "2026-12-18T20:50:13Z"
         },
         "optional": [
           "neopixel Chamber",
@@ -358,20 +370,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 12.281388888877025
+            "used_h": 12.781388888875505
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 12.281388888877025
+            "used_h": 12.781388888875505
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 12.281388888877025
+            "used_h": 12.781388888875505
           }
         },
-        "total_h": 12.281388888877025
+        "total_h": 12.781388888875505
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -748,10 +760,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.23099295794963837
+        "heat_rate": 0.20061221718788147
       },
       "heater_bed": {
-        "heat_rate": 1.6942942142486572
+        "heat_rate": 1.837756633758545
       }
     }
   },
