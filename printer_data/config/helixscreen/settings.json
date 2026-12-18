@@ -165,7 +165,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"PLA-Lidipt-79.1298g-1h32m.gcode\",\"job_id\":\"000039\",\"object_height\":21.2,\"start_time\":1797625969.4865196}",
+        "last_occupied": "{\"filename\":\"PLA-Geschenk_box-228.878g-4h23m.gcode\",\"job_id\":\"000037\",\"object_height\":40.0,\"start_time\":1797525887.822997}",
         "outlines": "{\"filename\":\"PLA-Lidipt-79.1298g-1h32m.gcode\",\"objects\":[[[27.0,77.6],[271.9,77.6],[271.9,256.7],[27.0,256.7]]]}"
       },
       "default_macros": {
@@ -304,7 +304,7 @@
             "tmc2240 stepper_z2",
             "tmc2240 stepper_z3"
           ],
-          "timestamp": "2026-12-18T20:50:13Z"
+          "timestamp": "2026-12-18T23:09:56Z"
         },
         "optional": [
           "neopixel Chamber",
@@ -370,20 +370,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 12.781388888875505
+            "used_h": 13.379999999984818
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 12.781388888875505
+            "used_h": 13.379999999984818
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 12.781388888875505
+            "used_h": 13.379999999984818
           }
         },
-        "total_h": 12.781388888875505
+        "total_h": 13.379999999984818
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
